@@ -1,0 +1,3 @@
+# PC Cleaner - requirements.txt
+# No external dependencies required!
+# Python 3.8+ includes tkinter by default on Windows

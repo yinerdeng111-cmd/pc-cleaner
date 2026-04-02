@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import main; print\\('Import successful'\\)\")",
+      "Bash(python -c \"from core.scanner import get_file_info, scan_large_files, format_size; print\\('Import OK'\\)\")",
+      "Bash(python -c \"from gui.scan_tab import ScanTab; print\\('GUI import OK'\\)\")",
+      "Bash(python -c \"from gui.scan_tab import ScanTab; from gui.duplicates_tab import DuplicatesTab; print\\('Import OK'\\)\")",
+      "Bash(claude --version)"
+    ]
+  }
+}
